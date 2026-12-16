@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+
+<html dir="ltr" lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agile AI Systems — Kuwait & Gulf AI Solutions</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="icon" type="image/png" href="logo.png">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Agile AI Systems — Kuwait &amp; Gulf AI Solutions</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2232%22%20fill%3D%22%23243746%22%2F%3E%3Cpath%20d%3D%22M18%2046%2029%2018h6l11%2028h-7l-2-7H27l-2%207zm11-13h6l-3-9z%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E" rel="icon" type="image/svg+xml"/>
 <style>
 :root {
   --primary: #ffffff;
   --primary-light: #f1f5f9;
   --accent: #047857;
   --accent-light: #047857;
-  --accent-glow: rgba(5,150,105,0.15);
+  --accent-glow: rgba(36,55,70,0.15);
   --indigo: #4338ca;
   --indigo-light: #4338ca;
   --text: #0f172a;
@@ -24,9 +25,9 @@
   --surface-card: #ffffff;
   --border: #dce3eb;
   --border-strong: #94a3b8;
-  --gradient-hero: linear-gradient(135deg, #ffffff 0%, #f5f7ff 50%, #f0fdf8 100%);
-  --gradient-card: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
-  --shadow-glow: 0 0 40px rgba(5,150,105,0.1);
+  --gradient-hero: var(--primary);
+  --gradient-card: var(--primary);
+  --shadow-glow: 0 0 40px rgba(36,55,70,0.1);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -36,92 +37,92 @@ body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;backg
 .nav.scrolled{background:rgba(255,255,255,0.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
 .nav-inner{max-width:1280px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:.75rem;font-weight:800;font-size:1.25rem;letter-spacing:-0.5px}
-.logo-icon{width:36px;height:36px;background:linear-gradient(135deg,var(--accent),var(--indigo));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem}
+.logo-icon{width:36px;height:36px;background:var(--primary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1rem}
 .nav-links{display:flex;gap:2rem;align-items:center}
 .nav-links a{color:var(--text-muted);text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}
 .nav-links a:hover{color:var(--text)}
-.nav-cta{background:linear-gradient(135deg,var(--accent),var(--indigo));color:#fff;padding:.6rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:600;font-size:.85rem;transition:transform .2s,box-shadow .2s}
-.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(5,150,105,0.3)}
+.nav-cta{background:var(--primary);color:#fff;padding:.6rem 1.5rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:.85rem;transition:transform .2s,box-shadow .2s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:none}
 .mobile-toggle{display:none;background:none;border:none;color:var(--text);font-size:1.5rem;cursor:pointer}
 .hero{min-height:100vh;display:flex;align-items:center;position:relative;background:var(--gradient-hero);overflow:hidden}
-.hero::after{content:"";position:absolute;bottom:0;left:0;right:0;height:200px;background:linear-gradient(to top,var(--surface),transparent);pointer-events:none}
-.hero-grid{position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(148,163,184,0.08) 1px,transparent 0);background-size:40px 40px;pointer-events:none}
-.hero-orb{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(5,150,105,0.15) 0%,transparent 70%);top:10%;right:-10%;animation:float 8s ease-in-out infinite}
-.hero-orb-2{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(67,56,202,0.12) 0%,transparent 70%);bottom:10%;left:-5%;animation:float 10s ease-in-out infinite reverse}
+.hero::after{content:"";position:absolute;bottom:0;left:0;right:0;height:200px;background:var(--primary);pointer-events:none}
+.hero-grid{position:absolute;inset:0;background-image:var(--primary);background-size:40px 40px;pointer-events:none}
+.hero-orb{position:absolute;width:500px;height:500px;border-radius:4px;background:var(--primary);top:10%;right:-10%;}
+.hero-orb-2{position:absolute;width:400px;height:400px;border-radius:4px;background:var(--primary);bottom:10%;left:-5%;}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-30px)}}
 .hero-inner{max-width:1280px;margin:0 auto;padding:8rem 2rem 4rem;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;position:relative;z-index:2}
-.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(5,150,105,0.1);border:1px solid rgba(5,150,105,0.2);padding:.4rem 1rem;border-radius:100px;font-size:.8rem;color:var(--accent-light);margin-bottom:1.5rem;font-weight:500}
-.hero-badge span{width:6px;height:6px;background:var(--accent-light);border-radius:50%;animation:pulse 2s infinite}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(36,55,70,0.1);border:1px solid rgba(36,55,70,0.2);padding:.4rem 1rem;border-radius:4px;font-size:.8rem;color:var(--accent-light);margin-bottom:1.5rem;font-weight:500}
+.hero-badge span{width:6px;height:6px;background:var(--accent-light);border-radius:4px;}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
 .hero h1{font-size:3.8rem;font-weight:800;line-height:1.1;letter-spacing:-2px;margin-bottom:1.5rem}
-.hero h1 .gradient{background:linear-gradient(135deg,var(--text),var(--accent-light),var(--indigo-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero h1 .gradient{background:var(--primary);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .hero p{font-size:1.15rem;color:var(--text-muted);max-width:540px;margin-bottom:2rem;line-height:1.7}
 .hero-buttons{display:flex;gap:1rem;flex-wrap:wrap}
-.btn-primary{background:linear-gradient(135deg,var(--accent),var(--indigo));color:#fff;padding:1rem 2rem;border-radius:12px;text-decoration:none;font-weight:600;font-size:.95rem;border:none;cursor:pointer;transition:all .3s;box-shadow:0 4px 20px rgba(5,150,105,0.25)}
-.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(5,150,105,0.35)}
-.btn-secondary{background:transparent;color:var(--text);padding:1rem 2rem;border-radius:12px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--border-strong);transition:all .3s}
-.btn-secondary:hover{border-color:var(--accent);background:rgba(5,150,105,0.05)}
-.chat-demo{background:var(--surface-elevated);border:1px solid var(--border);border-radius:20px;padding:1.5rem;box-shadow:0 20px 50px rgba(15,23,42,0.09);position:relative}
-.chat-demo::before{content:"";position:absolute;top:-1px;left:20%;right:20%;height:1px;background:linear-gradient(90deg,transparent,var(--accent-light),transparent)}
+.btn-primary{background:var(--primary);color:#fff;padding:1rem 2rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem;border:none;cursor:pointer;transition:all .3s;box-shadow:none}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:none}
+.btn-secondary{background:transparent;color:var(--text);padding:1rem 2rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--border-strong);transition:all .3s}
+.btn-secondary:hover{border-color:var(--accent);background:rgba(36,55,70,0.05)}
+.chat-demo{background:var(--surface-elevated);border:1px solid var(--border);border-radius:4px;padding:1.5rem;box-shadow:none;position:relative}
+.chat-demo::before{content:"";position:absolute;top:-1px;left:20%;right:20%;height:1px;background:var(--primary)}
 .chat-header{display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
-.chat-avatar{width:36px;height:36px;background:linear-gradient(135deg,var(--accent),var(--indigo));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.chat-avatar{width:36px;height:36px;background:var(--primary);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.9rem}
 .chat-header-text h4{font-size:.85rem;font-weight:600}
 .chat-header-text span{font-size:.75rem;color:var(--text-dim)}
-.chat-bubble{max-width:85%;padding:.85rem 1.1rem;border-radius:14px;margin-bottom:.75rem;font-size:.9rem;animation:slideIn .4s ease-out}
-.chat-bubble.ai{background:rgba(5,150,105,0.08);border:1px solid rgba(5,150,105,0.15);align-self:flex-start}
+.chat-bubble{max-width:85%;padding:.85rem 1.1rem;border-radius:4px;margin-bottom:.75rem;font-size:.9rem;}
+.chat-bubble.ai{background:rgba(36,55,70,0.08);border:1px solid rgba(36,55,70,0.15);align-self:flex-start}
 .chat-bubble.user{background:var(--primary-light);border:1px solid var(--border);margin-left:auto;text-align:right}
 .chat-bubble .emoji{margin-right:.3rem}
 @keyframes slideIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
 .chat-input{display:flex;gap:.5rem;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border)}
-.chat-input input{flex:1;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:.6rem 1rem;color:var(--text);font-size:.85rem;outline:none}
+.chat-input input{flex:1;background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:.6rem 1rem;color:var(--text);font-size:.85rem;outline:none}
 .chat-input input::placeholder{color:var(--text-dim)}
-.chat-input button{background:var(--accent);border:none;color:#fff;padding:.6rem 1.2rem;border-radius:10px;cursor:pointer;font-weight:500;font-size:.85rem}
+.chat-input button{background:var(--accent);border:none;color:#fff;padding:.6rem 1.2rem;border-radius:4px;cursor:pointer;font-weight:500;font-size:.85rem}
 .stats-bar{background:var(--surface-elevated);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:2.5rem 0}
 .stats-inner{max-width:1280px;margin:0 auto;padding:0 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
-.stat-number{font-size:2.5rem;font-weight:800;background:linear-gradient(135deg,var(--text),var(--accent-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-number{font-size:2.5rem;font-weight:800;background:var(--primary);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .stat-label{font-size:.85rem;color:var(--text-dim);margin-top:.25rem;text-transform:uppercase;letter-spacing:1px}
 .section{padding:6rem 0}
 .section-inner{max-width:1280px;margin:0 auto;padding:0 2rem}
 .section-header{text-align:center;margin-bottom:4rem}
-.section-tag{display:inline-block;background:rgba(5,150,105,0.1);border:1px solid rgba(5,150,105,0.2);padding:.35rem 1rem;border-radius:100px;font-size:.75rem;color:var(--accent-light);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:1rem}
+.section-tag{display:inline-block;background:rgba(36,55,70,0.1);border:1px solid rgba(36,55,70,0.2);padding:.35rem 1rem;border-radius:4px;font-size:.75rem;color:var(--accent-light);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:1rem}
 .section-title{font-size:2.5rem;font-weight:800;letter-spacing:-1px;margin-bottom:1rem}
 .section-subtitle{color:var(--text-muted);font-size:1.1rem;max-width:600px;margin:0 auto;line-height:1.7}
 .problem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
-.problem-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:center;transition:all .3s}
-.problem-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:var(--shadow-glow)}
+.problem-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:4px;padding:2rem;text-align:center;transition:all .3s}
+.problem-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:none}
 .problem-icon{font-size:2.5rem;margin-bottom:1rem;opacity:.8}
 .problem-card h4{font-size:1rem;font-weight:600;margin-bottom:.5rem}
 .problem-card p{font-size:.85rem;color:var(--text-dim)}
 .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.service-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:20px;padding:2.5rem;position:relative;overflow:hidden;transition:all .3s}
-.service-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent),var(--indigo));opacity:0;transition:opacity .3s}
+.service-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:4px;padding:2.5rem;position:relative;overflow:hidden;transition:all .3s}
+.service-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--primary);opacity:0;transition:opacity .3s}
 .service-card:hover::before{opacity:1}
-.service-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:var(--shadow-glow)}
+.service-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:none}
 .service-num{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:var(--accent-light);margin-bottom:1rem;font-weight:500}
 .service-icon{font-size:2.5rem;margin-bottom:1.5rem;display:block}
 .service-card h3{font-size:1.15rem;font-weight:700;margin-bottom:.75rem}
 .service-card p{color:var(--text-dim);font-size:.9rem;line-height:1.7;margin-bottom:1.5rem}
 .service-tags{display:flex;flex-wrap:wrap;gap:.5rem}
-.service-tag{font-size:.75rem;padding:.3rem .7rem;background:rgba(148,163,184,0.08);border:1px solid var(--border);border-radius:6px;color:var(--text-muted)}
-.rpa-section{background:linear-gradient(180deg,var(--surface) 0%,#f8fafc 50%,var(--surface) 100%)}
+.service-tag{font-size:.75rem;padding:.3rem .7rem;background:rgba(148,163,184,0.08);border:1px solid var(--border);border-radius:4px;color:var(--text-muted)}
+.rpa-section{background:var(--primary)}
 .rpa-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
 .rpa-features{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
 .rpa-feature{display:flex;gap:1rem;align-items:flex-start}
-.rpa-feature-icon{width:44px;height:44px;background:rgba(5,150,105,0.1);border:1px solid rgba(5,150,105,0.2);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.rpa-feature-icon{width:44px;height:44px;background:rgba(36,55,70,0.1);border:1px solid rgba(36,55,70,0.2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
 .rpa-feature h4{font-size:.95rem;font-weight:600;margin-bottom:.3rem}
 .rpa-feature p{font-size:.85rem;color:var(--text-dim)}
-.workflow-card{background:var(--surface-elevated);border:1px solid var(--border);border-radius:20px;padding:2rem}
-.workflow-step{display:flex;align-items:center;gap:1rem;padding:1rem;background:#f1f5f9;border-radius:12px;margin-bottom:.75rem;border:1px solid var(--border);transition:all .3s}
-.workflow-step:hover{border-color:rgba(5,150,105,0.3)}
-.workflow-step-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem}
-.workflow-step.done .workflow-step-icon{background:rgba(5,150,105,0.15);color:var(--accent-light)}
-.workflow-step.running .workflow-step-icon{background:rgba(99,102,241,0.15);color:var(--indigo-light);animation:pulse 2s infinite}
+.workflow-card{background:var(--surface-elevated);border:1px solid var(--border);border-radius:4px;padding:2rem}
+.workflow-step{display:flex;align-items:center;gap:1rem;padding:1rem;background:#f1f5f9;border-radius:4px;margin-bottom:.75rem;border:1px solid var(--border);transition:all .3s}
+.workflow-step:hover{border-color:rgba(36,55,70,0.3)}
+.workflow-step-icon{width:36px;height:36px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1rem}
+.workflow-step.done .workflow-step-icon{background:rgba(36,55,70,0.15);color:var(--accent-light)}
+.workflow-step.running .workflow-step-icon{background:rgba(36,55,70,0.15);color:var(--indigo-light);}
 .workflow-step.queued .workflow-step-icon{background:rgba(148,163,184,0.1);color:var(--text-dim)}
 .workflow-step-info h5{font-size:.85rem;font-weight:600}
 .workflow-step-info p{font-size:.75rem;color:var(--text-dim)}
-.workflow-step-status{margin-left:auto;font-size:.75rem;padding:.25rem .6rem;border-radius:6px;font-weight:500}
-.workflow-step.done .workflow-step-status{background:rgba(5,150,105,0.1);color:var(--accent-light)}
-.workflow-step.running .workflow-step-status{background:rgba(99,102,241,0.1);color:var(--indigo-light)}
+.workflow-step-status{margin-left:auto;font-size:.75rem;padding:.25rem .6rem;border-radius:4px;font-weight:500}
+.workflow-step.done .workflow-step-status{background:rgba(36,55,70,0.1);color:var(--accent-light)}
+.workflow-step.running .workflow-step-status{background:rgba(36,55,70,0.1);color:var(--indigo-light)}
 .workflow-step.queued .workflow-step-status{background:rgba(148,163,184,0.08);color:var(--text-dim)}
 .workflow-arrow{text-align:center;color:var(--text-dim);font-size:1.2rem;margin:-.25rem 0}
 .workflow-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid var(--border)}
@@ -129,67 +130,67 @@ body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;backg
 .workflow-stat-num{font-size:1.5rem;font-weight:700;color:var(--accent-light)}
 .workflow-stat-label{font-size:.75rem;color:var(--text-dim);margin-top:.25rem}
 .platform-section{background:var(--surface-elevated)}
-.dashboard-showcase{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:2rem;box-shadow:0 20px 50px rgba(15,23,42,0.08)}
+.dashboard-showcase{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:2rem;box-shadow:none}
 .dashboard-tabs{display:flex;gap:.5rem;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
-.dashboard-tab{padding:.5rem 1rem;border-radius:8px;font-size:.85rem;font-weight:500;cursor:pointer;transition:all .2s;background:transparent;border:none;color:var(--text-muted)}
-.dashboard-tab.active{background:rgba(5,150,105,0.1);color:var(--accent-light)}
+.dashboard-tab{padding:.5rem 1rem;border-radius:4px;font-size:.85rem;font-weight:500;cursor:pointer;transition:all .2s;background:transparent;border:none;color:var(--text-muted)}
+.dashboard-tab.active{background:rgba(36,55,70,0.1);color:var(--accent-light)}
 .dashboard-tab:hover{color:var(--text)}
 .dashboard-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.5rem}
-.dashboard-main{background:var(--surface-elevated);border:1px solid var(--border);border-radius:16px;padding:1.5rem}
-.dashboard-chart{height:200px;background:linear-gradient(180deg,rgba(5,150,105,0.05) 0%,transparent 100%);border-radius:12px;display:flex;align-items:flex-end;padding:1rem;gap:.5rem}
-.chart-bar{flex:1;background:linear-gradient(to top,var(--accent),var(--indigo));border-radius:4px 4px 0 0;opacity:.7;transition:opacity .3s}
+.dashboard-main{background:var(--surface-elevated);border:1px solid var(--border);border-radius:4px;padding:1.5rem}
+.dashboard-chart{height:200px;background:var(--primary);border-radius:4px;display:flex;align-items:flex-end;padding:1rem;gap:.5rem}
+.chart-bar{flex:1;background:var(--primary);border-radius:4px;opacity:.7;transition:opacity .3s}
 .chart-bar:hover{opacity:1}
 .dashboard-side{display:flex;flex-direction:column;gap:1rem}
-.dashboard-metric{background:var(--surface-elevated);border:1px solid var(--border);border-radius:16px;padding:1.5rem;text-align:center}
+.dashboard-metric{background:var(--surface-elevated);border:1px solid var(--border);border-radius:4px;padding:1.5rem;text-align:center}
 .dashboard-metric-num{font-size:2rem;font-weight:800;color:var(--accent-light)}
 .dashboard-metric-label{font-size:.8rem;color:var(--text-dim);margin-top:.25rem}
-.inbox-demo{background:var(--surface-elevated);border:1px solid var(--border);border-radius:20px;overflow:hidden;display:grid;grid-template-columns:280px 1fr;min-height:500px}
+.inbox-demo{background:var(--surface-elevated);border:1px solid var(--border);border-radius:4px;overflow:hidden;display:grid;grid-template-columns:280px 1fr;min-height:500px}
 .inbox-sidebar{padding:1.5rem;border-right:1px solid var(--border)}
 .inbox-sidebar h4{font-size:.85rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:1rem}
-.inbox-channel{display:flex;align-items:center;gap:.75rem;padding:.75rem;border-radius:10px;margin-bottom:.25rem;cursor:pointer;transition:all .2s}
-.inbox-channel:hover{background:rgba(5,150,105,0.05)}
-.inbox-channel.active{background:rgba(5,150,105,0.1);border:1px solid rgba(5,150,105,0.2)}
+.inbox-channel{display:flex;align-items:center;gap:.75rem;padding:.75rem;border-radius:4px;margin-bottom:.25rem;cursor:pointer;transition:all .2s}
+.inbox-channel:hover{background:rgba(36,55,70,0.05)}
+.inbox-channel.active{background:rgba(36,55,70,0.1);border:1px solid rgba(36,55,70,0.2)}
 .inbox-channel-icon{font-size:1.2rem}
 .inbox-channel-info h5{font-size:.85rem;font-weight:500}
 .inbox-channel-info span{font-size:.75rem;color:var(--text-dim)}
 .inbox-main{padding:1.5rem;display:flex;flex-direction:column}
 .inbox-messages{flex:1;overflow-y:auto}
-.inbox-msg{display:flex;gap:1rem;margin-bottom:1.5rem;animation:slideIn .3s ease-out}
-.inbox-msg-avatar{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
-.inbox-msg.ai .inbox-msg-avatar{background:linear-gradient(135deg,var(--accent),var(--indigo))}
+.inbox-msg{display:flex;gap:1rem;margin-bottom:1.5rem;}
+.inbox-msg-avatar{width:36px;height:36px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.inbox-msg.ai .inbox-msg-avatar{background:var(--primary)}
 .inbox-msg.customer .inbox-msg-avatar{background:var(--primary-light)}
-.inbox-msg-content{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:1rem;max-width:80%}
-.inbox-msg.ai .inbox-msg-content{border-color:rgba(5,150,105,0.2)}
+.inbox-msg-content{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:1rem;max-width:80%}
+.inbox-msg.ai .inbox-msg-content{border-color:rgba(36,55,70,0.2)}
 .inbox-msg h5{font-size:.8rem;font-weight:600;margin-bottom:.3rem}
 .inbox-msg p{font-size:.85rem;color:var(--text-muted);line-height:1.6}
 .inbox-msg .msg-lang{font-size:.7rem;color:var(--text-dim);margin-top:.5rem;font-style:italic}
 .doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.doc-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:20px;padding:2.5rem;transition:all .3s}
-.doc-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:var(--shadow-glow)}
-.doc-card-icon{width:56px;height:56px;background:rgba(5,150,105,0.1);border:1px solid rgba(5,150,105,0.2);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.5rem}
+.doc-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:4px;padding:2.5rem;transition:all .3s}
+.doc-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:none}
+.doc-card-icon{width:56px;height:56px;background:rgba(36,55,70,0.1);border:1px solid rgba(36,55,70,0.2);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1.5rem}
 .doc-card h3{font-size:1.1rem;font-weight:700;margin-bottom:.75rem}
 .doc-card p{color:var(--text-dim);font-size:.9rem;line-height:1.7;margin-bottom:1.5rem}
 .doc-tags{display:flex;flex-wrap:wrap;gap:.5rem}
 .gulf-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem;margin-top:3rem}
-.gulf-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:16px;padding:2rem;text-align:center;transition:all .3s}
+.gulf-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:4px;padding:2rem;text-align:center;transition:all .3s}
 .gulf-card:hover{border-color:var(--accent);transform:translateY(-5px)}
 .gulf-flag{font-size:3rem;margin-bottom:1rem}
 .gulf-card h4{font-size:1rem;font-weight:600;margin-bottom:.5rem}
 .gulf-card p{font-size:.8rem;color:var(--text-dim)}
 .gulf-features{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
 .gulf-feature{display:flex;align-items:center;gap:.75rem;font-size:.9rem;color:var(--text-muted)}
-.gulf-feature::before{content:"✦";color:var(--accent-light)}
+.gulf-feature::before{content:"";color:var(--accent-light)}
 .data-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3rem}
-.data-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:20px;padding:2.5rem;text-align:center;transition:all .3s}
-.data-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:var(--shadow-glow)}
+.data-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:4px;padding:2.5rem;text-align:center;transition:all .3s}
+.data-card:hover{border-color:var(--border-strong);transform:translateY(-5px);box-shadow:none}
 .data-icon{font-size:2.5rem;margin-bottom:1.5rem;display:block}
 .data-card h3{font-size:1.05rem;font-weight:700;margin-bottom:.75rem}
 .data-card p{color:var(--text-dim);font-size:.85rem;line-height:1.7}
 .pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;align-items:start}
-.pricing-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:20px;padding:2rem;position:relative;transition:all .3s}
+.pricing-card{background:var(--gradient-card);border:1px solid var(--border);border-radius:4px;padding:2rem;position:relative;transition:all .3s}
 .pricing-card:hover{border-color:var(--border-strong);transform:translateY(-5px)}
-.pricing-card.popular{border-color:var(--accent);box-shadow:0 0 30px rgba(5,150,105,0.1)}
-.pricing-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--accent),var(--indigo));color:#fff;padding:.35rem 1rem;border-radius:100px;font-size:.75rem;font-weight:600}
+.pricing-card.popular{border-color:var(--accent);box-shadow:none}
+.pricing-badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--primary);color:#fff;padding:.35rem 1rem;border-radius:4px;font-size:.75rem;font-weight:600}
 .pricing-name{font-size:1.1rem;font-weight:700;margin-bottom:.25rem}
 .pricing-desc{font-size:.85rem;color:var(--text-dim);margin-bottom:1.5rem}
 .pricing-price{font-size:2.5rem;font-weight:800;margin-bottom:.25rem}
@@ -198,29 +199,29 @@ body::before{content:"";position:fixed;top:0;left:0;width:100%;height:100%;backg
 .pricing-features{list-style:none;margin-bottom:2rem}
 .pricing-features li{display:flex;align-items:center;gap:.5rem;margin-bottom:.75rem;font-size:.85rem;color:var(--text-muted)}
 .pricing-features li::before{content:"✓";color:var(--accent-light);font-weight:700}
-.pricing-btn{display:block;width:100%;padding:.85rem;border-radius:10px;text-align:center;font-weight:600;font-size:.9rem;text-decoration:none;transition:all .3s;border:none;cursor:pointer}
-.pricing-btn.primary{background:linear-gradient(135deg,var(--accent),var(--indigo));color:#fff}
-.pricing-btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(5,150,105,0.3)}
+.pricing-btn{display:block;width:100%;padding:.85rem;border-radius:4px;text-align:center;font-weight:600;font-size:.9rem;text-decoration:none;transition:all .3s;border:none;cursor:pointer}
+.pricing-btn.primary{background:var(--primary);color:#fff}
+.pricing-btn.primary:hover{transform:translateY(-2px);box-shadow:none}
 .pricing-btn.secondary{background:transparent;color:var(--text);border:1px solid var(--border-strong)}
 .pricing-btn.secondary:hover{border-color:var(--accent)}
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;position:relative}
-.process-grid::before{content:"";position:absolute;top:40px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,var(--accent),var(--indigo));opacity:.3}
+.process-grid::before{content:"";position:absolute;top:40px;left:12.5%;right:12.5%;height:2px;background:var(--primary);opacity:.3}
 .process-step{text-align:center;position:relative;z-index:2}
-.process-num{width:60px;height:60px;background:var(--surface-elevated);border:2px solid var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.25rem;font-weight:700;color:var(--accent-light);margin:0 auto 1.5rem;position:relative}
+.process-num{width:60px;height:60px;background:var(--surface-elevated);border:2px solid var(--accent);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:1.25rem;font-weight:700;color:var(--accent-light);margin:0 auto 1.5rem;position:relative}
 .process-step h3{font-size:1.1rem;font-weight:700;margin-bottom:.5rem}
 .process-step p{font-size:.85rem;color:var(--text-dim);line-height:1.7}
 .faq-list{max-width:800px;margin:0 auto}
-.faq-item{border:1px solid var(--border);border-radius:16px;margin-bottom:1rem;overflow:hidden;transition:all .3s}
+.faq-item{border:1px solid var(--border);border-radius:4px;margin-bottom:1rem;overflow:hidden;transition:all .3s}
 .faq-item:hover{border-color:var(--border-strong)}
 .faq-question{padding:1.5rem;display:flex;justify-content:space-between;align-items:center;cursor:pointer;background:var(--gradient-card)}
 .faq-question h4{font-size:1rem;font-weight:600}
-.faq-icon{width:28px;height:28px;border-radius:50%;background:rgba(5,150,105,0.1);display:flex;align-items:center;justify-content:center;color:var(--accent-light);font-size:1.2rem;transition:transform .3s}
+.faq-icon{width:28px;height:28px;border-radius:4px;background:rgba(36,55,70,0.1);display:flex;align-items:center;justify-content:center;color:var(--accent-light);font-size:1.2rem;transition:transform .3s}
 .faq-item.open .faq-icon{transform:rotate(45deg)}
 .faq-answer{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease}
 .faq-item.open .faq-answer{max-height:300px;padding:0 1.5rem 1.5rem}
 .faq-answer p{color:var(--text-dim);font-size:.9rem;line-height:1.7}
-.cta-section{background:linear-gradient(135deg,#f0fdf8,#eef2ff);position:relative;overflow:hidden}
-.cta-section::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(5,150,105,0.1) 0%,transparent 70%)}
+.cta-section{background:var(--primary);position:relative;overflow:hidden}
+.cta-section::before{content:"";position:absolute;inset:0;background:var(--primary)}
 .cta-inner{max-width:800px;margin:0 auto;padding:6rem 2rem;text-align:center;position:relative;z-index:2}
 .cta-inner h2{font-size:2.8rem;font-weight:800;margin-bottom:1rem;letter-spacing:-1px}
 .cta-inner p{font-size:1.1rem;color:var(--text-muted);margin-bottom:2rem}
@@ -287,781 +288,816 @@ body::before { display: none; }
   outline: 3px solid var(--indigo); outline-offset: 3px;
 }
 ::selection { background: #d1fae5; color: #064e3b; }
+
+/* Editorial white theme */
+:root {
+ --primary:#243746; --primary-light:#f0f2f3;
+ --accent:#243746; --accent-light:#243746; --indigo:#243746; --indigo-light:#243746;
+ --surface:#fff; --surface-elevated:#f7f8f9; --surface-card:#fff;
+ --text:#202a33; --text-muted:#4b5660; --text-dim:#56616b;
+ --border:#dce1e4; --border-strong:#9ba6ae;
+ --gradient-hero:#fff; --gradient-card:#fff; --shadow-glow:none;
+}
+body { font-family:Arial,Helvetica,sans-serif; }
+.hero { min-height:auto; border-bottom:1px solid var(--border); }
+.hero-inner { padding-top:10rem; padding-bottom:5rem; }
+.hero h1 { font-size:clamp(2.3rem,4.3vw,3.6rem); letter-spacing:-1.5px; font-weight:600; }
+.hero h1 .gradient { color:var(--text); }
+.section-title,.cta-inner h2 { font-weight:600; letter-spacing:-.7px; }
+.hero::after,.chat-demo::before,.service-card::before,.cta-section::before,.process-grid::before { display:none; }
+.hero-badge,.section-tag { background:none; border:0; border-radius:0; padding:0; color:var(--text-muted); }
+.section-header { text-align:left; margin-bottom:2.8rem; }
+.section-subtitle { margin:0; max-width:720px; }
+.section { padding:4.5rem 0; }
+.services-grid,.doc-grid { gap:0 2.5rem; }
+.service-card,.doc-card,.problem-card,.data-card,.gulf-card {
+ border:0; border-top:1px solid var(--border); border-radius:0; padding:1.8rem 0; background:transparent; text-align:left;
+}
+.service-card:hover,.doc-card:hover,.problem-card:hover,.data-card:hover,.gulf-card:hover,.pricing-card:hover,
+.btn-primary:hover,.nav-cta:hover,.pricing-btn.primary:hover { transform:none; box-shadow:none; }
+.service-icon,.problem-icon,.doc-card-icon,.data-icon,.rpa-feature-icon {
+ width:32px; height:32px; background:none; border:0; color:var(--text); font-size:1rem;
+}
+.service-tag { background:none; border:0; border-left:1px solid var(--border); border-radius:0; padding:.1rem .6rem; }
+.service-tag:first-child { border-left:0; padding-left:0; }
+.rpa-section,.cta-section { background:var(--surface-elevated); }
+.chart-bar,.btn-primary,.nav-cta,.pricing-btn.primary,.logo-icon,.chat-avatar,.inbox-msg.ai .inbox-msg-avatar { background:var(--primary); }
+.dashboard-chart { background:#f0f2f3; }
+.chat-demo,.dashboard-showcase { box-shadow:none; background:#fff; }
+.pricing-badge { position:static; display:inline-block; transform:none; background:#e9edef; color:var(--text); margin-bottom:1rem; border-radius:2px; }
+.pricing-card.popular { border-color:var(--primary); box-shadow:none; }
+.process-num { border:0; border-radius:0; width:auto; height:auto; justify-content:flex-start; background:none; font-size:1rem; }
+.process-step { text-align:left; border-top:1px solid var(--border); padding-top:1.5rem; }
+.reveal,.reveal.visible { opacity:1; transform:none; transition:none; }
+::selection { background:#dce4e9; color:#202a33; }
+@media(max-width:768px) {
+ .hero-inner { padding-top:7rem; gap:2rem; }
+ .section { padding:3rem 0; }
+ .cta-inner { padding:3rem 1.25rem; }
+ .cta-inner h2 { font-size:2rem; }
+ .chat-demo { width:100%; min-width:0; }
+ .chat-input input { min-width:0; }
+ .dashboard-tabs { flex-wrap:wrap; }
+}
 </style>
 </head>
 <body><nav class="nav" id="nav">
-  <div class="nav-inner">
-    <div class="logo">
-      <img src="logo.png" alt="Agile AI Systems Logo" style="width: 36px; height: 36px; object-fit: contain; border-radius: 8px;">
+<div class="nav-inner">
+<div class="logo">
+<img alt="Agile AI Systems Logo" src="logo.png" style="width: 36px; height: 36px; object-fit: contain; border-radius: 8px;"/>
       AgileAI Systems
     </div>
-    <div class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#rpa">Automation</a>
-      <a href="#platform">Platform</a>
-      <a href="#docs">Documents</a>
-      <a href="#pricing">Pricing</a>
-      <a href="signup.html?plan=business" class="nav-cta">Get Started →</a>
-    </div>
-    <button class="mobile-toggle">☰</button>
-  </div>
-</nav>
-
-<section class="hero">
-  <div class="hero-grid"></div>
-  <div class="hero-orb"></div>
-  <div class="hero-orb-2"></div>
-  <div class="hero-inner">
-    <div class="hero-content">
-      <div class="hero-badge"><span></span>Powering Gulf Businesses with AI</div>
-      <h1>Build Smarter.<br><span class="gradient">Automate Faster.</span><br>Grow Bigger.</h1>
-      <p>Agile AI Systems delivers intelligent automation, AI chatbots, RPA workflows, and unified customer engagement platforms built specifically for Kuwait and Gulf businesses.</p>
-      <div class="hero-buttons">
-        <a href="signup.html?plan=business" class="btn-primary">Start Free Trial</a>
-        <a href="#services" class="btn-secondary">Explore Services</a>
-      </div>
-    </div>
-    <div class="chat-demo">
-      <div class="chat-header">
-        <div class="chat-avatar">🤖</div>
-        <div class="chat-header-text">
-          <h4>Agile AI Assistant</h4>
-          <span>Online — Arabic & English</span>
-        </div>
-      </div>
-      <div class="chat-bubble ai"><span class="emoji">👋</span> مرحباً! كيف أقدر أساعدك اليوم؟</div>
-      <div class="chat-bubble user">I need to check my invoice status</div>
-      <div class="chat-bubble ai">Invoice <strong>#INV-089</strong> is pending approval. Shall I send a payment reminder?</div>
-      <div class="chat-bubble user">Yes please!</div>
-      <div class="chat-bubble ai"><span class="emoji">✅</span> Reminder sent! Anything else I can help with?</div>
-      <div class="chat-input">
-        <input type="text" placeholder="Type your message..." readonly>
-        <button>Send</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="stats-bar">
-  <div class="stats-inner">
-    <div class="stat">
-      <div class="stat-number">2,847</div>
-      <div class="stat-label">Chats Today</div>
-    </div>
-    <div class="stat">
-      <div class="stat-number">340%</div>
-      <div class="stat-label">Faster Response</div>
-    </div>
-    <div class="stat">
-      <div class="stat-number">99.2%</div>
-      <div class="stat-label">Uptime SLA</div>
-    </div>
-    <div class="stat">
-      <div class="stat-number">6</div>
-      <div class="stat-label">Gulf Countries</div>
-    </div>
-  </div>
+<div class="nav-links">
+<a href="#services">Services</a>
+<a href="#rpa">Automation</a>
+<a href="#platform">Platform</a>
+<a href="#docs">Documents</a>
+<a href="#pricing">Pricing</a>
+<a class="nav-cta" href="signup.html?plan=business">Get Started →</a>
 </div>
+<button class="mobile-toggle"></button>
+</div>
+</nav>
+<section class="hero">
 
-<section class="section">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">The Challenge</div>
-      <h2 class="section-title">Gulf Businesses Face Unique AI Gaps</h2>
-      <p class="section-subtitle">Generic AI tools don't understand Gulf Arabic dialects, local compliance, or regional business culture. We built from scratch for the Gulf.</p>
-    </div>
-    <div class="problem-grid">
-      <div class="problem-card reveal">
-        <div class="problem-icon">🌐</div>
-        <h4>Language Barrier</h4>
-        <p>Global AI fails at Gulf Arabic dialects, losing customers who prefer native communication.</p>
-      </div>
-      <div class="problem-card reveal">
-        <div class="problem-icon">⚖️</div>
-        <h4>Compliance Complexity</h4>
-        <p>VAT, Zakat, WPS, and local regulations require Gulf-specific automation logic.</p>
-      </div>
-      <div class="problem-card reveal">
-        <div class="problem-icon">🔗</div>
-        <h4>Fragmented Systems</h4>
-        <p>ERP, CRM, accounting, and messaging apps don't talk to each other without custom integration.</p>
-      </div>
-      <div class="problem-card reveal">
-        <div class="problem-icon">⏰</div>
-        <h4>Slow Response Times</h4>
-        <p>Customers expect instant answers 24/7, but most Gulf SMEs can't afford round-the-clock teams.</p>
-      </div>
-    </div>
-  </div>
+
+
+<div class="hero-inner">
+<div class="hero-content">
+<div class="hero-badge">Powering Gulf Businesses with AI</div>
+<h1>Build Smarter.<br/><span class="gradient">Automate Faster.</span><br/>Grow Bigger.</h1>
+<p>Agile AI Systems delivers intelligent automation, AI chatbots, RPA workflows, and unified customer engagement platforms built specifically for Kuwait and Gulf businesses.</p>
+<div class="hero-buttons">
+<a class="btn-primary" href="signup.html?plan=business">Start Free Trial</a>
+<a class="btn-secondary" href="#services">Explore Services</a>
+</div>
+</div>
+<div class="chat-demo">
+<div class="chat-header">
+<div class="chat-avatar">A</div>
+<div class="chat-header-text">
+<h4>Agile AI Assistant</h4>
+<span>Online — Arabic &amp; English</span>
+</div>
+</div>
+<div class="chat-bubble ai"> مرحباً! كيف أقدر أساعدك اليوم؟</div>
+<div class="chat-bubble user">I need to check my invoice status</div>
+<div class="chat-bubble ai">Invoice <strong>#INV-089</strong> is pending approval. Shall I send a payment reminder?</div>
+<div class="chat-bubble user">Yes please!</div>
+<div class="chat-bubble ai"> Reminder sent! Anything else I can help with?</div>
+<div class="chat-input">
+<input placeholder="Type your message..." readonly="" type="text"/>
+<button>Send</button>
+</div>
+</div>
+</div>
 </section>
-
+<div class="stats-bar">
+<div class="stats-inner">
+<div class="stat">
+<div class="stat-number">2,847</div>
+<div class="stat-label">Chats Today</div>
+</div>
+<div class="stat">
+<div class="stat-number">340%</div>
+<div class="stat-label">Faster Response</div>
+</div>
+<div class="stat">
+<div class="stat-number">99.2%</div>
+<div class="stat-label">Uptime SLA</div>
+</div>
+<div class="stat">
+<div class="stat-number">6</div>
+<div class="stat-label">Gulf Countries</div>
+</div>
+</div>
+</div>
+<section class="section">
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">The Challenge</div>
+<h2 class="section-title">Gulf Businesses Face Unique AI Gaps</h2>
+<p class="section-subtitle">Generic AI tools don't understand Gulf Arabic dialects, local compliance, or regional business culture. We built from scratch for the Gulf.</p>
+</div>
+<div class="problem-grid">
+<div class="problem-card reveal">
+<div class="problem-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<h4>Language Barrier</h4>
+<p>Global AI fails at Gulf Arabic dialects, losing customers who prefer native communication.</p>
+</div>
+<div class="problem-card reveal">
+<div class="problem-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<h4>Compliance Complexity</h4>
+<p>VAT, Zakat, WPS, and local regulations require Gulf-specific automation logic.</p>
+</div>
+<div class="problem-card reveal">
+<div class="problem-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="m10 14 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0M16 8l1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0) scale(.9 1)"></path></svg></div>
+<h4>Fragmented Systems</h4>
+<p>ERP, CRM, accounting, and messaging apps don't talk to each other without custom integration.</p>
+</div>
+<div class="problem-card reveal">
+<div class="problem-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<h4>Slow Response Times</h4>
+<p>Customers expect instant answers 24/7, but most Gulf SMEs can't afford round-the-clock teams.</p>
+</div>
+</div>
+</div>
+</section>
 <section class="section" id="services" style="background:var(--surface-elevated)">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Our Services</div>
-      <h2 class="section-title">Everything Your Business Needs</h2>
-      <p class="section-subtitle">Five AI-driven services engineered from the ground up for Gulf businesses — connected, intelligent, and ready to scale.</p>
-    </div>
-    <div class="services-grid">
-      <div class="service-card reveal">
-        <div class="service-num">01</div>
-        <span class="service-icon">🎨</span>
-        <h3>Web Design & Development</h3>
-        <p>Stunning, conversion-optimized websites built for Gulf businesses. Bilingual Arabic/English by default, mobile-first always.</p>
-        <div class="service-tags">
-          <span class="service-tag">Arabic RTL</span>
-          <span class="service-tag">Mobile-First</span>
-          <span class="service-tag">SEO Ready</span>
-          <span class="service-tag">E-Commerce</span>
-        </div>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-num">02</div>
-        <span class="service-icon">🤖</span>
-        <h3>AI Chatbots</h3>
-        <p>Context-aware chatbots that understand Gulf Arabic dialects and automate thousands of conversations daily across all channels.</p>
-        <div class="service-tags">
-          <span class="service-tag">Gulf Arabic</span>
-          <span class="service-tag">WhatsApp</span>
-          <span class="service-tag">Instagram</span>
-          <span class="service-tag">Web Widget</span>
-        </div>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-num">03</div>
-        <span class="service-icon">🔗</span>
-        <h3>Unified Chat Platform</h3>
-        <p>One dashboard for ALL customer conversations — WhatsApp, Instagram, web chat, and email — with AI-assisted replies and live analytics.</p>
-        <div class="service-tags">
-          <span class="service-tag">All Channels</span>
-          <span class="service-tag">Team Routing</span>
-          <span class="service-tag">AI Replies</span>
-          <span class="service-tag">Analytics</span>
-        </div>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-num">04</div>
-        <span class="service-icon">🧾</span>
-        <h3>AI Accounting</h3>
-        <p>Smart accounting automation for Gulf SMEs — VAT, Zakat, WPS payroll, and Arabic financial reporting fully automated.</p>
-        <div class="service-tags">
-          <span class="service-tag">Kuwait VAT</span>
-          <span class="service-tag">Zakat</span>
-          <span class="service-tag">WPS Payroll</span>
-          <span class="service-tag">Auto Journal</span>
-        </div>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-num">05</div>
-        <span class="service-icon">⚡</span>
-        <h3>Automated Customer Service</h3>
-        <p>End-to-end customer service automation resolving 80% of inquiries instantly — 24/7, bilingual, with smart escalation to human agents.</p>
-        <div class="service-tags">
-          <span class="service-tag">24/7 Coverage</span>
-          <span class="service-tag">Smart FAQ</span>
-          <span class="service-tag">Order Tracking</span>
-          <span class="service-tag">Human Handoff</span>
-        </div>
-      </div>
-      <div class="service-card reveal">
-        <div class="service-num">06</div>
-        <span class="service-icon">📊</span>
-        <h3>Big Data & Analytics</h3>
-        <p>Turn every interaction into insight. Predictive analytics, demand forecasting, and real-time KPI dashboards for Gulf markets.</p>
-        <div class="service-tags">
-          <span class="service-tag">Predictive AI</span>
-          <span class="service-tag">Real-Time</span>
-          <span class="service-tag">Sentiment</span>
-          <span class="service-tag">Reports</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Our Services</div>
+<h2 class="section-title">Everything Your Business Needs</h2>
+<p class="section-subtitle">Five AI-driven services engineered from the ground up for Gulf businesses — connected, intelligent, and ready to scale.</p>
+</div>
+<div class="services-grid">
+<div class="service-card reveal">
+<div class="service-num">01</div>
+<span class="service-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="16" rx="1" width="18" x="3" y="4"></rect><path d="M3 9h18M7 6h1M10 6h1"></path></svg></span>
+<h3>Web Design &amp; Development</h3>
+<p>Stunning, conversion-optimized websites built for Gulf businesses. Bilingual Arabic/English by default, mobile-first always.</p>
+<div class="service-tags">
+<span class="service-tag">Arabic RTL</span>
+<span class="service-tag">Mobile-First</span>
+<span class="service-tag">SEO Ready</span>
+<span class="service-tag">E-Commerce</span>
+</div>
+</div>
+<div class="service-card reveal">
+<div class="service-num">02</div>
+<span class="service-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M4 4h16v12H9l-5 4z"></path><path d="M8 8h8M8 12h5"></path></svg></span>
+<h3>AI Chatbots</h3>
+<p>Context-aware chatbots that understand Gulf Arabic dialects and automate thousands of conversations daily across all channels.</p>
+<div class="service-tags">
+<span class="service-tag">Gulf Arabic</span>
+<span class="service-tag">WhatsApp</span>
+<span class="service-tag">Instagram</span>
+<span class="service-tag">Web Widget</span>
+</div>
+</div>
+<div class="service-card reveal">
+<div class="service-num">03</div>
+<span class="service-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="m10 14 4-4M8 16l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0M16 8l1-1a4 4 0 0 1 6 6l-4 4a4 4 0 0 1-6 0" transform="translate(1 0) scale(.9 1)"></path></svg></span>
+<h3>Unified Chat Platform</h3>
+<p>One dashboard for ALL customer conversations — WhatsApp, Instagram, web chat, and email — with AI-assisted replies and live analytics.</p>
+<div class="service-tags">
+<span class="service-tag">All Channels</span>
+<span class="service-tag">Team Routing</span>
+<span class="service-tag">AI Replies</span>
+<span class="service-tag">Analytics</span>
+</div>
+</div>
+<div class="service-card reveal">
+<div class="service-num">04</div>
+<span class="service-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"></path></svg></span>
+<h3>AI Accounting</h3>
+<p>Smart accounting automation for Gulf SMEs — VAT, Zakat, WPS payroll, and Arabic financial reporting fully automated.</p>
+<div class="service-tags">
+<span class="service-tag">Kuwait VAT</span>
+<span class="service-tag">Zakat</span>
+<span class="service-tag">WPS Payroll</span>
+<span class="service-tag">Auto Journal</span>
+</div>
+</div>
+<div class="service-card reveal">
+<div class="service-num">05</div>
+<span class="service-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></span>
+<h3>Automated Customer Service</h3>
+<p>End-to-end customer service automation resolving 80% of inquiries instantly — 24/7, bilingual, with smart escalation to human agents.</p>
+<div class="service-tags">
+<span class="service-tag">24/7 Coverage</span>
+<span class="service-tag">Smart FAQ</span>
+<span class="service-tag">Order Tracking</span>
+<span class="service-tag">Human Handoff</span>
+</div>
+</div>
+<div class="service-card reveal">
+<div class="service-num">06</div>
+<span class="service-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M4 3v17h17M8 16v-5M13 16V7M18 16V4"></path></svg></span>
+<h3>Big Data &amp; Analytics</h3>
+<p>Turn every interaction into insight. Predictive analytics, demand forecasting, and real-time KPI dashboards for Gulf markets.</p>
+<div class="service-tags">
+<span class="service-tag">Predictive AI</span>
+<span class="service-tag">Real-Time</span>
+<span class="service-tag">Sentiment</span>
+<span class="service-tag">Reports</span>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section rpa-section" id="rpa">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">RPA & Process Automation</div>
-      <h2 class="section-title">Automate Any Process.<br>Execute Any Transaction.</h2>
-      <p class="section-subtitle">Our Robotic Process Automation engine handles complex multi-step workflows — from invoice processing to vendor payments — exactly like a human, only faster and error-free.</p>
-    </div>
-    <div class="rpa-grid">
-      <div class="rpa-features reveal">
-        <div class="rpa-feature">
-          <div class="rpa-feature-icon">🔄</div>
-          <div>
-            <h4>End-to-End Workflow Automation</h4>
-            <p>Automate entire business processes across systems from trigger to completion without human intervention.</p>
-          </div>
-        </div>
-        <div class="rpa-feature">
-          <div class="rpa-feature-icon">💸</div>
-          <div>
-            <h4>Automated Transactions & Payments</h4>
-            <p>Execute payments, journal entries, and financial transactions automatically based on defined business rules.</p>
-          </div>
-        </div>
-        <div class="rpa-feature">
-          <div class="rpa-feature-icon">🧩</div>
-          <div>
-            <h4>System Integrations</h4>
-            <p>Connect ERP, CRM, accounting software, and banking systems into one automated ecosystem.</p>
-          </div>
-        </div>
-        <div class="rpa-feature">
-          <div class="rpa-feature-icon">⚠️</div>
-          <div>
-            <h4>Smart Exception Handling</h4>
-            <p>When workflows hit edge cases the system flags them for human review — nothing falls through the cracks.</p>
-          </div>
-        </div>
-      </div>
-      <div class="workflow-card reveal">
-        <h4 style="margin-bottom:1.5rem;font-size:1.1rem">⚙️ Active Workflow: Invoice Processing</h4>
-        <div class="workflow-step done">
-          <div class="workflow-step-icon">📄</div>
-          <div class="workflow-step-info">
-            <h5>Invoice Received (PDF)</h5>
-            <p>Trigger: Email attachment detected</p>
-          </div>
-          <span class="workflow-step-status">Done</span>
-        </div>
-        <div class="workflow-arrow">↓</div>
-        <div class="workflow-step done">
-          <div class="workflow-step-icon">🔍</div>
-          <div class="workflow-step-info">
-            <h5>AI Data Extraction</h5>
-            <p>Vendor, amount, due date parsed</p>
-          </div>
-          <span class="workflow-step-status">Done</span>
-        </div>
-        <div class="workflow-arrow">↓</div>
-        <div class="workflow-step running">
-          <div class="workflow-step-icon">✅</div>
-          <div class="workflow-step-info">
-            <h5>3-Way PO Matching</h5>
-            <p>Matching against PO & receipt</p>
-          </div>
-          <span class="workflow-step-status">Running</span>
-        </div>
-        <div class="workflow-arrow">↓</div>
-        <div class="workflow-step queued">
-          <div class="workflow-step-icon">💳</div>
-          <div class="workflow-step-info">
-            <h5>Payment Execution</h5>
-            <p>Auto-schedule via KNET/bank</p>
-          </div>
-          <span class="workflow-step-status">Queued</span>
-        </div>
-        <div class="workflow-arrow">↓</div>
-        <div class="workflow-step queued">
-          <div class="workflow-step-icon">📊</div>
-          <div class="workflow-step-info">
-            <h5>Journal Entry Posted</h5>
-            <p>Auto-post to accounting system</p>
-          </div>
-          <span class="workflow-step-status">Queued</span>
-        </div>
-        <div class="workflow-stats">
-          <div class="workflow-stat">
-            <div class="workflow-stat-num">147</div>
-            <div class="workflow-stat-label">Active Workflows</div>
-          </div>
-          <div class="workflow-stat">
-            <div class="workflow-stat-num">99.2%</div>
-            <div class="workflow-stat-label">Success Rate</div>
-          </div>
-          <div class="workflow-stat">
-            <div class="workflow-stat-num">4.2s</div>
-            <div class="workflow-stat-label">Avg Cycle Time</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">RPA &amp; Process Automation</div>
+<h2 class="section-title">Automate Any Process.<br/>Execute Any Transaction.</h2>
+<p class="section-subtitle">Our Robotic Process Automation engine handles complex multi-step workflows — from invoice processing to vendor payments — exactly like a human, only faster and error-free.</p>
+</div>
+<div class="rpa-grid">
+<div class="rpa-features reveal">
+<div class="rpa-feature">
+<div class="rpa-feature-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<div>
+<h4>End-to-End Workflow Automation</h4>
+<p>Automate entire business processes across systems from trigger to completion without human intervention.</p>
+</div>
+</div>
+<div class="rpa-feature">
+<div class="rpa-feature-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<div>
+<h4>Automated Transactions &amp; Payments</h4>
+<p>Execute payments, journal entries, and financial transactions automatically based on defined business rules.</p>
+</div>
+</div>
+<div class="rpa-feature">
+<div class="rpa-feature-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<div>
+<h4>System Integrations</h4>
+<p>Connect ERP, CRM, accounting software, and banking systems into one automated ecosystem.</p>
+</div>
+</div>
+<div class="rpa-feature">
+<div class="rpa-feature-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<div>
+<h4>Smart Exception Handling</h4>
+<p>When workflows hit edge cases the system flags them for human review — nothing falls through the cracks.</p>
+</div>
+</div>
+</div>
+<div class="workflow-card reveal">
+<h4 style="margin-bottom:1.5rem;font-size:1.1rem"> Active Workflow: Invoice Processing</h4>
+<div class="workflow-step done">
+<div class="workflow-step-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"></path></svg></div>
+<div class="workflow-step-info">
+<h5>Invoice Received (PDF)</h5>
+<p>Trigger: Email attachment detected</p>
+</div>
+<span class="workflow-step-status">Done</span>
+</div>
+<div class="workflow-arrow">↓</div>
+<div class="workflow-step done">
+<div class="workflow-step-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><circle cx="10" cy="10" r="6"></circle><path d="m15 15 6 6"></path></svg></div>
+<div class="workflow-step-info">
+<h5>AI Data Extraction</h5>
+<p>Vendor, amount, due date parsed</p>
+</div>
+<span class="workflow-step-status">Done</span>
+</div>
+<div class="workflow-arrow">↓</div>
+<div class="workflow-step running">
+<div class="workflow-step-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="m5 12 4 4L19 6"></path></svg></div>
+<div class="workflow-step-info">
+<h5>3-Way PO Matching</h5>
+<p>Matching against PO &amp; receipt</p>
+</div>
+<span class="workflow-step-status">Running</span>
+</div>
+<div class="workflow-arrow">↓</div>
+<div class="workflow-step queued">
+<div class="workflow-step-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<div class="workflow-step-info">
+<h5>Payment Execution</h5>
+<p>Auto-schedule via KNET/bank</p>
+</div>
+<span class="workflow-step-status">Queued</span>
+</div>
+<div class="workflow-arrow">↓</div>
+<div class="workflow-step queued">
+<div class="workflow-step-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M4 3v17h17M8 16v-5M13 16V7M18 16V4"></path></svg></div>
+<div class="workflow-step-info">
+<h5>Journal Entry Posted</h5>
+<p>Auto-post to accounting system</p>
+</div>
+<span class="workflow-step-status">Queued</span>
+</div>
+<div class="workflow-stats">
+<div class="workflow-stat">
+<div class="workflow-stat-num">147</div>
+<div class="workflow-stat-label">Active Workflows</div>
+</div>
+<div class="workflow-stat">
+<div class="workflow-stat-num">99.2%</div>
+<div class="workflow-stat-label">Success Rate</div>
+</div>
+<div class="workflow-stat">
+<div class="workflow-stat-num">4.2s</div>
+<div class="workflow-stat-label">Avg Cycle Time</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section platform-section" id="platform">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Live Dashboard</div>
-      <h2 class="section-title">Real-Time Command Center</h2>
-      <p class="section-subtitle">Monitor every conversation, metric, and workflow from a single dashboard — your AI operations always current, always clear.</p>
-    </div>
-    <div class="dashboard-showcase reveal">
-      <div class="dashboard-tabs">
-        <button class="dashboard-tab active">Overview</button>
-        <button class="dashboard-tab">By Source</button>
-        <button class="dashboard-tab">By User</button>
-        <button class="dashboard-tab">Top Questions</button>
-      </div>
-      <div class="dashboard-grid">
-        <div class="dashboard-main">
-          <h4 style="margin-bottom:1rem;font-size:.9rem;color:var(--text-dim)">Messages — Last 30 Days</h4>
-          <div class="dashboard-chart">
-            <div class="chart-bar" style="height:40%"></div>
-            <div class="chart-bar" style="height:65%"></div>
-            <div class="chart-bar" style="height:45%"></div>
-            <div class="chart-bar" style="height:80%"></div>
-            <div class="chart-bar" style="height:55%"></div>
-            <div class="chart-bar" style="height:90%"></div>
-            <div class="chart-bar" style="height:70%"></div>
-            <div class="chart-bar" style="height:85%"></div>
-            <div class="chart-bar" style="height:60%"></div>
-            <div class="chart-bar" style="height:75%"></div>
-            <div class="chart-bar" style="height:50%"></div>
-            <div class="chart-bar" style="height:95%"></div>
-          </div>
-          <div style="display:flex;justify-content:space-between;margin-top:1rem;font-size:.75rem;color:var(--text-dim)">
-            <span>Jun 1</span><span>Jun 5</span><span>Jun 10</span><span>Jun 15</span><span>Jun 20</span><span>Jun 25</span><span>Jun 30</span>
-          </div>
-        </div>
-        <div class="dashboard-side">
-          <div class="dashboard-metric">
-            <div class="dashboard-metric-num">11</div>
-            <div class="dashboard-metric-label">Open Tickets</div>
-          </div>
-          <div class="dashboard-metric">
-            <div class="dashboard-metric-num">27</div>
-            <div class="dashboard-metric-label">In Progress</div>
-          </div>
-          <div class="dashboard-metric">
-            <div class="dashboard-metric-num">142</div>
-            <div class="dashboard-metric-label">Resolved Today</div>
-          </div>
-          <div class="dashboard-metric">
-            <div class="dashboard-metric-num">4.8★</div>
-            <div class="dashboard-metric-label">Avg Rating</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Live Dashboard</div>
+<h2 class="section-title">Real-Time Command Center</h2>
+<p class="section-subtitle">Monitor every conversation, metric, and workflow from a single dashboard — your AI operations always current, always clear.</p>
+</div>
+<div class="dashboard-showcase reveal">
+<div class="dashboard-tabs">
+<button class="dashboard-tab active">Overview</button>
+<button class="dashboard-tab">By Source</button>
+<button class="dashboard-tab">By User</button>
+<button class="dashboard-tab">Top Questions</button>
+</div>
+<div class="dashboard-grid">
+<div class="dashboard-main">
+<h4 style="margin-bottom:1rem;font-size:.9rem;color:var(--text-dim)">Messages — Last 30 Days</h4>
+<div class="dashboard-chart">
+<div class="chart-bar" style="height:40%"></div>
+<div class="chart-bar" style="height:65%"></div>
+<div class="chart-bar" style="height:45%"></div>
+<div class="chart-bar" style="height:80%"></div>
+<div class="chart-bar" style="height:55%"></div>
+<div class="chart-bar" style="height:90%"></div>
+<div class="chart-bar" style="height:70%"></div>
+<div class="chart-bar" style="height:85%"></div>
+<div class="chart-bar" style="height:60%"></div>
+<div class="chart-bar" style="height:75%"></div>
+<div class="chart-bar" style="height:50%"></div>
+<div class="chart-bar" style="height:95%"></div>
+</div>
+<div style="display:flex;justify-content:space-between;margin-top:1rem;font-size:.75rem;color:var(--text-dim)">
+<span>Jun 1</span><span>Jun 5</span><span>Jun 10</span><span>Jun 15</span><span>Jun 20</span><span>Jun 25</span><span>Jun 30</span>
+</div>
+</div>
+<div class="dashboard-side">
+<div class="dashboard-metric">
+<div class="dashboard-metric-num">11</div>
+<div class="dashboard-metric-label">Open Tickets</div>
+</div>
+<div class="dashboard-metric">
+<div class="dashboard-metric-num">27</div>
+<div class="dashboard-metric-label">In Progress</div>
+</div>
+<div class="dashboard-metric">
+<div class="dashboard-metric-num">142</div>
+<div class="dashboard-metric-label">Resolved Today</div>
+</div>
+<div class="dashboard-metric">
+<div class="dashboard-metric-num">4.8</div>
+<div class="dashboard-metric-label">Avg Rating</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Unified Platform</div>
-      <h2 class="section-title">One Inbox. Every Conversation.</h2>
-      <p class="section-subtitle">Stop juggling apps. Manage all customer conversations — web chat, email, and messaging platforms — from one AI-powered workspace with full team collaboration.</p>
-    </div>
-    <div class="inbox-demo reveal">
-      <div class="inbox-sidebar">
-        <h4>Channels</h4>
-        <div class="inbox-channel active">
-          <span class="inbox-channel-icon">💬</span>
-          <div class="inbox-channel-info">
-            <h5>WhatsApp Business</h5>
-            <span>11 active chats</span>
-          </div>
-        </div>
-        <div class="inbox-channel">
-          <span class="inbox-channel-icon">📧</span>
-          <div class="inbox-channel-info">
-            <h5>Email</h5>
-            <span>3 unread</span>
-          </div>
-        </div>
-        <div class="inbox-channel">
-          <span class="inbox-channel-icon">🌐</span>
-          <div class="inbox-channel-info">
-            <h5>Web Chat</h5>
-            <span>7 visitors</span>
-          </div>
-        </div>
-        <div class="inbox-channel">
-          <span class="inbox-channel-icon">📸</span>
-          <div class="inbox-channel-info">
-            <h5>Instagram</h5>
-            <span>2 DMs</span>
-          </div>
-        </div>
-      </div>
-      <div class="inbox-main">
-        <div class="inbox-messages">
-          <div class="inbox-msg customer">
-            <div class="inbox-msg-avatar">C</div>
-            <div class="inbox-msg-content">
-              <h5>Customer</h5>
-              <p>كم سعر الاشتراك الشهري؟</p>
-              <span class="msg-lang">Detected: Arabic (Gulf)</span>
-            </div>
-          </div>
-          <div class="inbox-msg ai">
-            <div class="inbox-msg-avatar">🤖</div>
-            <div class="inbox-msg-content">
-              <h5>Agile AI</h5>
-              <p>الاشتراك يبدأ من 49 دينار. هل تريد تفاصيل أكثر عن الخطة الاحترافية؟</p>
-              <span class="msg-lang">Replied in: Arabic (Gulf)</span>
-            </div>
-          </div>
-          <div class="inbox-msg customer">
-            <div class="inbox-msg-avatar">C</div>
-            <div class="inbox-msg-content">
-              <h5>Customer</h5>
-              <p>Tell me about the Pro plan</p>
-              <span class="msg-lang">Detected: English</span>
-            </div>
-          </div>
-          <div class="inbox-msg ai">
-            <div class="inbox-msg-avatar">🤖</div>
-            <div class="inbox-msg-content">
-              <h5>Agile AI</h5>
-              <p>Pro plan: unlimited chats + full analytics + priority support + custom integrations. Book a demo? 🚀</p>
-              <span class="msg-lang">Replied in: English</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Unified Platform</div>
+<h2 class="section-title">One Inbox. Every Conversation.</h2>
+<p class="section-subtitle">Stop juggling apps. Manage all customer conversations — web chat, email, and messaging platforms — from one AI-powered workspace with full team collaboration.</p>
+</div>
+<div class="inbox-demo reveal">
+<div class="inbox-sidebar">
+<h4>Channels</h4>
+<div class="inbox-channel active">
+<span class="inbox-channel-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M4 4h16v12H9l-5 4z"></path><path d="M8 8h8M8 12h5"></path></svg></span>
+<div class="inbox-channel-info">
+<h5>WhatsApp Business</h5>
+<span>11 active chats</span>
+</div>
+</div>
+<div class="inbox-channel">
+<span class="inbox-channel-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"></path></svg></span>
+<div class="inbox-channel-info">
+<h5>Email</h5>
+<span>3 unread</span>
+</div>
+</div>
+<div class="inbox-channel">
+<span class="inbox-channel-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></span>
+<div class="inbox-channel-info">
+<h5>Web Chat</h5>
+<span>7 visitors</span>
+</div>
+</div>
+<div class="inbox-channel">
+<span class="inbox-channel-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="16" rx="1" width="18" x="3" y="4"></rect><path d="M3 9h18M7 6h1M10 6h1"></path></svg></span>
+<div class="inbox-channel-info">
+<h5>Instagram</h5>
+<span>2 DMs</span>
+</div>
+</div>
+</div>
+<div class="inbox-main">
+<div class="inbox-messages">
+<div class="inbox-msg customer">
+<div class="inbox-msg-avatar">C</div>
+<div class="inbox-msg-content">
+<h5>Customer</h5>
+<p>كم سعر الاشتراك الشهري؟</p>
+<span class="msg-lang">Detected: Arabic (Gulf)</span>
+</div>
+</div>
+<div class="inbox-msg ai">
+<div class="inbox-msg-avatar">A</div>
+<div class="inbox-msg-content">
+<h5>Agile AI</h5>
+<p>الاشتراك يبدأ من 49 دينار. هل تريد تفاصيل أكثر عن الخطة الاحترافية؟</p>
+<span class="msg-lang">Replied in: Arabic (Gulf)</span>
+</div>
+</div>
+<div class="inbox-msg customer">
+<div class="inbox-msg-avatar">C</div>
+<div class="inbox-msg-content">
+<h5>Customer</h5>
+<p>Tell me about the Pro plan</p>
+<span class="msg-lang">Detected: English</span>
+</div>
+</div>
+<div class="inbox-msg ai">
+<div class="inbox-msg-avatar">A</div>
+<div class="inbox-msg-content">
+<h5>Agile AI</h5>
+<p>Pro plan: unlimited chats + full analytics + priority support + custom integrations. Book a demo? </p>
+<span class="msg-lang">Replied in: English</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section" id="docs" style="background:var(--surface-elevated)">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">AI Document Intelligence</div>
-      <h2 class="section-title">Smart Document Archiving</h2>
-      <p class="section-subtitle">Upload any document and let AI read, classify, tag, and archive it automatically — with intelligent search, workflow routing, and e-signature built in.</p>
-    </div>
-    <div class="doc-grid">
-      <div class="doc-card reveal">
-        <div class="doc-card-icon">🧠</div>
-        <h3>AI Auto-Classification</h3>
-        <p>AI reads every uploaded document and automatically identifies its type — Invoice, Report, Certificate, Financial Statement, Manual — with 90%+ confidence.</p>
-        <div class="doc-tags">
-          <span class="service-tag">Invoice</span>
-          <span class="service-tag">Report</span>
-          <span class="service-tag">Certificate</span>
-          <span class="service-tag">Financial</span>
-        </div>
-      </div>
-      <div class="doc-card reveal">
-        <div class="doc-card-icon">🔍</div>
-        <h3>Search by Content</h3>
-        <p>Find any document instantly by searching its actual content — not just the filename. Full-text search across all archived documents in Arabic and English.</p>
-        <div class="doc-tags">
-          <span class="service-tag">Full-Text</span>
-          <span class="service-tag">Arabic/English</span>
-          <span class="service-tag">Tag Search</span>
-        </div>
-      </div>
-      <div class="doc-card reveal">
-        <div class="doc-card-icon">⚡</div>
-        <h3>Workflow Pipeline</h3>
-        <p>Every document flows through a structured pipeline: Draft → Submitted → Reviewed → Approved → Archived, with role-based access and live status tracking.</p>
-        <div class="doc-tags">
-          <span class="service-tag">Draft</span>
-          <span class="service-tag">Review</span>
-          <span class="service-tag">Approval</span>
-          <span class="service-tag">Archive</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">AI Document Intelligence</div>
+<h2 class="section-title">Smart Document Archiving</h2>
+<p class="section-subtitle">Upload any document and let AI read, classify, tag, and archive it automatically — with intelligent search, workflow routing, and e-signature built in.</p>
+</div>
+<div class="doc-grid">
+<div class="doc-card reveal">
+<div class="doc-card-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<h3>AI Auto-Classification</h3>
+<p>AI reads every uploaded document and automatically identifies its type — Invoice, Report, Certificate, Financial Statement, Manual — with 90%+ confidence.</p>
+<div class="doc-tags">
+<span class="service-tag">Invoice</span>
+<span class="service-tag">Report</span>
+<span class="service-tag">Certificate</span>
+<span class="service-tag">Financial</span>
+</div>
+</div>
+<div class="doc-card reveal">
+<div class="doc-card-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><circle cx="10" cy="10" r="6"></circle><path d="m15 15 6 6"></path></svg></div>
+<h3>Search by Content</h3>
+<p>Find any document instantly by searching its actual content — not just the filename. Full-text search across all archived documents in Arabic and English.</p>
+<div class="doc-tags">
+<span class="service-tag">Full-Text</span>
+<span class="service-tag">Arabic/English</span>
+<span class="service-tag">Tag Search</span>
+</div>
+</div>
+<div class="doc-card reveal">
+<div class="doc-card-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></div>
+<h3>Workflow Pipeline</h3>
+<p>Every document flows through a structured pipeline: Draft → Submitted → Reviewed → Approved → Archived, with role-based access and live status tracking.</p>
+<div class="doc-tags">
+<span class="service-tag">Draft</span>
+<span class="service-tag">Review</span>
+<span class="service-tag">Approval</span>
+<span class="service-tag">Archive</span>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Big Data & Deep Analysis</div>
-      <h2 class="section-title">Turn Data Into Competitive Advantage</h2>
-      <p class="section-subtitle">Our AI doesn't just automate — it learns. Every interaction, transaction, and workflow feeds a deep analytics engine that surfaces insights you'd never find manually.</p>
-    </div>
-    <div class="gulf-features reveal" style="max-width:700px;margin:0 auto 3rem">
-      <div class="gulf-feature">Predictive demand forecasting for Gulf markets</div>
-      <div class="gulf-feature">Customer behavior pattern analysis in Arabic/English</div>
-      <div class="gulf-feature">Anomaly detection for financial transactions</div>
-      <div class="gulf-feature">Cross-channel sentiment tracking at scale</div>
-      <div class="gulf-feature">Real-time KPI dashboards with drill-down reports</div>
-    </div>
-    <div class="data-grid">
-      <div class="data-card reveal">
-        <span class="data-icon">🧠</span>
-        <h3>Deep Learning Models</h3>
-        <p>Custom neural networks trained on your industry data for precision predictions.</p>
-      </div>
-      <div class="data-card reveal">
-        <span class="data-icon">📡</span>
-        <h3>Real-Time Streams</h3>
-        <p>Process millions of events per second — decisions made in milliseconds.</p>
-      </div>
-      <div class="data-card reveal">
-        <span class="data-icon">🔮</span>
-        <h3>Predictive Analytics</h3>
-        <p>Forecast sales, churn, and demand before they happen — act proactively.</p>
-      </div>
-      <div class="data-card reveal">
-        <span class="data-icon">📊</span>
-        <h3>Executive Reports</h3>
-        <p>Boardroom-ready reports in Arabic & English with one click, always current.</p>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Big Data &amp; Deep Analysis</div>
+<h2 class="section-title">Turn Data Into Competitive Advantage</h2>
+<p class="section-subtitle">Our AI doesn't just automate — it learns. Every interaction, transaction, and workflow feeds a deep analytics engine that surfaces insights you'd never find manually.</p>
+</div>
+<div class="gulf-features reveal" style="max-width:700px;margin:0 auto 3rem">
+<div class="gulf-feature">Predictive demand forecasting for Gulf markets</div>
+<div class="gulf-feature">Customer behavior pattern analysis in Arabic/English</div>
+<div class="gulf-feature">Anomaly detection for financial transactions</div>
+<div class="gulf-feature">Cross-channel sentiment tracking at scale</div>
+<div class="gulf-feature">Real-time KPI dashboards with drill-down reports</div>
+</div>
+<div class="data-grid">
+<div class="data-card reveal">
+<span class="data-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></span>
+<h3>Deep Learning Models</h3>
+<p>Custom neural networks trained on your industry data for precision predictions.</p>
+</div>
+<div class="data-card reveal">
+<span class="data-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></span>
+<h3>Real-Time Streams</h3>
+<p>Process millions of events per second — decisions made in milliseconds.</p>
+</div>
+<div class="data-card reveal">
+<span class="data-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><rect height="6" width="6" x="3" y="3"></rect><rect height="6" width="6" x="15" y="15"></rect><path d="M9 6h9v9M3 18h8m-3-3 3 3-3 3"></path></svg></span>
+<h3>Predictive Analytics</h3>
+<p>Forecast sales, churn, and demand before they happen — act proactively.</p>
+</div>
+<div class="data-card reveal">
+<span class="data-icon"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24" width="24"><path d="M4 3v17h17M8 16v-5M13 16V7M18 16V4"></path></svg></span>
+<h3>Executive Reports</h3>
+<p>Boardroom-ready reports in Arabic &amp; English with one click, always current.</p>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section" style="background:var(--surface-elevated)">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Gulf-First Approach</div>
-      <h2 class="section-title">Built for Kuwait. Scaled for the Gulf.</h2>
-      <p class="section-subtitle">We don't localize generic tools — we build from scratch for Gulf business realities: local compliance, Arabic dialects, regional payments, and cultural nuance.</p>
-    </div>
-    <div class="gulf-grid">
-      <div class="gulf-card reveal">
-        <div class="gulf-flag">🇰🇼</div>
-        <h4>Kuwait</h4>
-        <p>Our home base. Deep understanding of Kuwaiti market dynamics and business culture.</p>
-      </div>
-      <div class="gulf-card reveal">
-        <div class="gulf-flag">🇸🇦</div>
-        <h4>Saudi Arabia</h4>
-        <p>Vision 2030 aligned. ZATCA-compliant e-invoicing ready.</p>
-      </div>
-      <div class="gulf-card reveal">
-        <div class="gulf-flag">🇦🇪</div>
-        <h4>UAE</h4>
-        <p>UAE VAT compliant. Enterprise AI for Dubai, Abu Dhabi, and beyond.</p>
-      </div>
-      <div class="gulf-card reveal">
-        <div class="gulf-flag">🇶🇦</div>
-        <h4>Qatar</h4>
-        <p>Full coverage for Doha-based enterprises and government.</p>
-      </div>
-      <div class="gulf-card reveal">
-        <div class="gulf-flag">🌐</div>
-        <h4>GCC Wide</h4>
-        <p>Bahrain & Oman included. Scalable solutions that grow with your expansion.</p>
-      </div>
-    </div>
-    <div class="gulf-features reveal" style="max-width:700px;margin:3rem auto 0">
-      <div class="gulf-feature">Full bilingual Arabic/English — Gulf dialects supported</div>
-      <div class="gulf-feature">KNET, Benefit, STCPay & regional payment integrations</div>
-      <div class="gulf-feature">VAT, Zakat, and WPS compliance fully embedded</div>
-      <div class="gulf-feature">Local hosting options for data sovereignty</div>
-    </div>
-  </div>
-</section>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Gulf-First Approach</div>
+<h2 class="section-title">Built for Kuwait. Scaled for the Gulf.</h2>
+<p class="section-subtitle">We don't localize generic tools — we build from scratch for Gulf business realities: local compliance, Arabic dialects, regional payments, and cultural nuance.</p>
+</div>
+<div class="gulf-grid">
+<div class="gulf-card reveal">
 
+<h4>Kuwait</h4>
+<p>Our home base. Deep understanding of Kuwaiti market dynamics and business culture.</p>
+</div>
+<div class="gulf-card reveal">
+
+<h4>Saudi Arabia</h4>
+<p>Vision 2030 aligned. ZATCA-compliant e-invoicing ready.</p>
+</div>
+<div class="gulf-card reveal">
+
+<h4>UAE</h4>
+<p>UAE VAT compliant. Enterprise AI for Dubai, Abu Dhabi, and beyond.</p>
+</div>
+<div class="gulf-card reveal">
+
+<h4>Qatar</h4>
+<p>Full coverage for Doha-based enterprises and government.</p>
+</div>
+<div class="gulf-card reveal">
+
+<h4>GCC Wide</h4>
+<p>Bahrain &amp; Oman included. Scalable solutions that grow with your expansion.</p>
+</div>
+</div>
+<div class="gulf-features reveal" style="max-width:700px;margin:3rem auto 0">
+<div class="gulf-feature">Full bilingual Arabic/English — Gulf dialects supported</div>
+<div class="gulf-feature">KNET, Benefit, STCPay &amp; regional payment integrations</div>
+<div class="gulf-feature">VAT, Zakat, and WPS compliance fully embedded</div>
+<div class="gulf-feature">Local hosting options for data sovereignty</div>
+</div>
+</div>
+</section>
 <section class="section" id="pricing">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Pricing</div>
-      <h2 class="section-title">Simple, Transparent Pricing</h2>
-      <p class="section-subtitle">Start small. Scale fast. No hidden fees. Cancel anytime. All plans include Gulf Arabic support and local compliance features.</p>
-    </div>
-    <div class="pricing-grid">
-      <div class="pricing-card reveal">
-        <div class="pricing-name">Starter</div>
-        <div class="pricing-desc">Ideal for small teams</div>
-        <div class="pricing-price">49 <span>KWD/mo</span></div>
-        <div class="pricing-period">Billed monthly</div>
-        <ul class="pricing-features">
-          <li>1 AI Chatbot</li>
-          <li>WhatsApp + Web Chat</li>
-          <li>1,000 conversations/mo</li>
-          <li>Basic Analytics</li>
-          <li>Email Support</li>
-        </ul>
-        <a href="signup.html?plan=starter" class="pricing-btn secondary">Get Started</a>
-      </div>
-      <div class="pricing-card popular reveal">
-        <div class="pricing-badge">Most Popular</div>
-        <div class="pricing-name">Business</div>
-        <div class="pricing-desc">For growing companies</div>
-        <div class="pricing-price">149 <span>KWD/mo</span></div>
-        <div class="pricing-period">Billed monthly</div>
-        <ul class="pricing-features">
-          <li>5 AI Chatbots</li>
-          <li>All Channels (WA, IG, FB, Web)</li>
-          <li>10,000 conversations/mo</li>
-          <li>AI Accounting Module</li>
-          <li>RPA Workflows (5 active)</li>
-          <li>Priority Support</li>
-        </ul>
-        <a href="signup.html?plan=business" class="pricing-btn primary">Start Free Trial</a>
-      </div>
-      <div class="pricing-card reveal">
-        <div class="pricing-name">Enterprise</div>
-        <div class="pricing-desc">For large organizations</div>
-        <div class="pricing-price">499 <span>KWD/mo</span></div>
-        <div class="pricing-period">Billed monthly</div>
-        <ul class="pricing-features">
-          <li>Unlimited AI Chatbots</li>
-          <li>Unlimited Channels</li>
-          <li>Unlimited Conversations</li>
-          <li>Full RPA Suite</li>
-          <li>Document Intelligence</li>
-          <li>Big Data Analytics</li>
-          <li>Dedicated Account Manager</li>
-          <li>SLA Guarantee</li>
-        </ul>
-        <a href="signup.html?plan=enterprise" class="pricing-btn secondary">Get Started</a>
-      </div>
-      <div class="pricing-card reveal">
-        <div class="pricing-name">Custom</div>
-        <div class="pricing-desc">Tailored solutions</div>
-        <div class="pricing-price">—</div>
-        <div class="pricing-period">Let's talk</div>
-        <ul class="pricing-features">
-          <li>On-Premises Hosting</li>
-          <li>Custom AI Training</li>
-          <li>White-Label Options</li>
-          <li>API Access</li>
-          <li>Multi-Location Deploy</li>
-          <li>24/7 Phone Support</li>
-        </ul>
-        <a href="#contact" class="pricing-btn secondary">Contact Sales</a>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Pricing</div>
+<h2 class="section-title">Simple, Transparent Pricing</h2>
+<p class="section-subtitle">Start small. Scale fast. No hidden fees. Cancel anytime. All plans include Gulf Arabic support and local compliance features.</p>
+</div>
+<div class="pricing-grid">
+<div class="pricing-card reveal">
+<div class="pricing-name">Starter</div>
+<div class="pricing-desc">Ideal for small teams</div>
+<div class="pricing-price">49 <span>KWD/mo</span></div>
+<div class="pricing-period">Billed monthly</div>
+<ul class="pricing-features">
+<li>1 AI Chatbot</li>
+<li>WhatsApp + Web Chat</li>
+<li>1,000 conversations/mo</li>
+<li>Basic Analytics</li>
+<li>Email Support</li>
+</ul>
+<a class="pricing-btn secondary" href="signup.html?plan=starter">Get Started</a>
+</div>
+<div class="pricing-card popular reveal">
+<div class="pricing-badge">Most Popular</div>
+<div class="pricing-name">Business</div>
+<div class="pricing-desc">For growing companies</div>
+<div class="pricing-price">149 <span>KWD/mo</span></div>
+<div class="pricing-period">Billed monthly</div>
+<ul class="pricing-features">
+<li>5 AI Chatbots</li>
+<li>All Channels (WA, IG, FB, Web)</li>
+<li>10,000 conversations/mo</li>
+<li>AI Accounting Module</li>
+<li>RPA Workflows (5 active)</li>
+<li>Priority Support</li>
+</ul>
+<a class="pricing-btn primary" href="signup.html?plan=business">Start Free Trial</a>
+</div>
+<div class="pricing-card reveal">
+<div class="pricing-name">Enterprise</div>
+<div class="pricing-desc">For large organizations</div>
+<div class="pricing-price">499 <span>KWD/mo</span></div>
+<div class="pricing-period">Billed monthly</div>
+<ul class="pricing-features">
+<li>Unlimited AI Chatbots</li>
+<li>Unlimited Channels</li>
+<li>Unlimited Conversations</li>
+<li>Full RPA Suite</li>
+<li>Document Intelligence</li>
+<li>Big Data Analytics</li>
+<li>Dedicated Account Manager</li>
+<li>SLA Guarantee</li>
+</ul>
+<a class="pricing-btn secondary" href="signup.html?plan=enterprise">Get Started</a>
+</div>
+<div class="pricing-card reveal">
+<div class="pricing-name">Custom</div>
+<div class="pricing-desc">Tailored solutions</div>
+<div class="pricing-price">—</div>
+<div class="pricing-period">Let's talk</div>
+<ul class="pricing-features">
+<li>On-Premises Hosting</li>
+<li>Custom AI Training</li>
+<li>White-Label Options</li>
+<li>API Access</li>
+<li>Multi-Location Deploy</li>
+<li>24/7 Phone Support</li>
+</ul>
+<a class="pricing-btn secondary" href="#contact">Contact Sales</a>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section" style="background:var(--surface-elevated)">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">Our Process</div>
-      <h2 class="section-title">Up and Running in Days</h2>
-      <p class="section-subtitle">A lean, proven onboarding process designed to get your AI systems live fast — no enterprise complexity, no long delays.</p>
-    </div>
-    <div class="process-grid">
-      <div class="process-step reveal">
-        <div class="process-num">01</div>
-        <h3>Discovery Call</h3>
-        <p>We map your business needs and identify where AI and RPA create the fastest, highest impact.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="process-num">02</div>
-        <h3>Custom Build</h3>
-        <p>Our team designs and trains AI models on your data, brand voice, and Gulf market requirements.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="process-num">03</div>
-        <h3>Integration</h3>
-        <p>We connect your website, ERP, accounting, document systems, and all other tools seamlessly.</p>
-      </div>
-      <div class="process-step reveal">
-        <div class="process-num">04</div>
-        <h3>Launch & Grow</h3>
-        <p>Go live with full monitoring. We continuously improve your AI's performance over time.</p>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">Our Process</div>
+<h2 class="section-title">Up and Running in Days</h2>
+<p class="section-subtitle">A lean, proven onboarding process designed to get your AI systems live fast — no enterprise complexity, no long delays.</p>
+</div>
+<div class="process-grid">
+<div class="process-step reveal">
+<div class="process-num">01</div>
+<h3>Discovery Call</h3>
+<p>We map your business needs and identify where AI and RPA create the fastest, highest impact.</p>
+</div>
+<div class="process-step reveal">
+<div class="process-num">02</div>
+<h3>Custom Build</h3>
+<p>Our team designs and trains AI models on your data, brand voice, and Gulf market requirements.</p>
+</div>
+<div class="process-step reveal">
+<div class="process-num">03</div>
+<h3>Integration</h3>
+<p>We connect your website, ERP, accounting, document systems, and all other tools seamlessly.</p>
+</div>
+<div class="process-step reveal">
+<div class="process-num">04</div>
+<h3>Launch &amp; Grow</h3>
+<p>Go live with full monitoring. We continuously improve your AI's performance over time.</p>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section">
-  <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-tag">FAQ</div>
-      <h2 class="section-title">Questions We Hear All the Time</h2>
-      <p class="section-subtitle">Can't find what you're looking for? Our team is happy to help.</p>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-          <h4>Do I need coding skills to use Agile AI Systems?</h4>
-          <div class="faq-icon">+</div>
-        </div>
-        <div class="faq-answer">
-          <p>Not at all. Agile AI is a fully no-code platform. You describe what you want your agent to do, upload your documents, configure your channels, and deploy — all from a visual interface. No engineering team needed.</p>
-        </div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-          <h4>Does your AI understand Gulf Arabic dialects?</h4>
-          <div class="faq-icon">+</div>
-        </div>
-        <div class="faq-answer">
-          <p>Yes — this is our core differentiator. Our NLP models are trained specifically on Gulf Arabic, including Kuwaiti, Saudi, and Emirati dialects. The AI detects the dialect automatically and responds in the same style.</p>
-        </div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-          <h4>Is my data stored locally in the Gulf?</h4>
-          <div class="faq-icon">+</div>
-        </div>
-        <div class="faq-answer">
-          <p>Yes. We offer local hosting options in Kuwait and Saudi Arabia for data sovereignty compliance. All data is encrypted at rest and in transit, with full PDPL and GDPR alignment.</p>
-        </div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-          <h4>How long does integration take?</h4>
-          <div class="faq-icon">+</div>
-        </div>
-        <div class="faq-answer">
-          <p>Most businesses go live within 3-5 days. Simple chatbot deployments can be done in hours. Complex ERP integrations with RPA typically take 1-2 weeks. We handle all the technical work.</p>
-        </div>
-      </div>
-      <div class="faq-item reveal">
-        <div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
-          <h4>Can you integrate with our existing ERP and accounting software?</h4>
-          <div class="faq-icon">+</div>
-        </div>
-        <div class="faq-answer">
-          <p>Absolutely. We integrate with all major ERP systems (SAP, Oracle, Odoo), accounting software (QuickBooks, Xero, local Gulf systems), CRMs (Salesforce, HubSpot), and banking APIs including KNET and Benefit.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="section-inner">
+<div class="section-header reveal">
+<div class="section-tag">FAQ</div>
+<h2 class="section-title">Questions We Hear All the Time</h2>
+<p class="section-subtitle">Can't find what you're looking for? Our team is happy to help.</p>
+</div>
+<div class="faq-list">
+<div class="faq-item reveal">
+<div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+<h4>Do I need coding skills to use Agile AI Systems?</h4>
+<div class="faq-icon">+</div>
+</div>
+<div class="faq-answer">
+<p>Not at all. Agile AI is a fully no-code platform. You describe what you want your agent to do, upload your documents, configure your channels, and deploy — all from a visual interface. No engineering team needed.</p>
+</div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+<h4>Does your AI understand Gulf Arabic dialects?</h4>
+<div class="faq-icon">+</div>
+</div>
+<div class="faq-answer">
+<p>Yes — this is our core differentiator. Our NLP models are trained specifically on Gulf Arabic, including Kuwaiti, Saudi, and Emirati dialects. The AI detects the dialect automatically and responds in the same style.</p>
+</div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+<h4>Is my data stored locally in the Gulf?</h4>
+<div class="faq-icon">+</div>
+</div>
+<div class="faq-answer">
+<p>Yes. We offer local hosting options in Kuwait and Saudi Arabia for data sovereignty compliance. All data is encrypted at rest and in transit, with full PDPL and GDPR alignment.</p>
+</div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+<h4>How long does integration take?</h4>
+<div class="faq-icon">+</div>
+</div>
+<div class="faq-answer">
+<p>Most businesses go live within 3-5 days. Simple chatbot deployments can be done in hours. Complex ERP integrations with RPA typically take 1-2 weeks. We handle all the technical work.</p>
+</div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+<h4>Can you integrate with our existing ERP and accounting software?</h4>
+<div class="faq-icon">+</div>
+</div>
+<div class="faq-answer">
+<p>Absolutely. We integrate with all major ERP systems (SAP, Oracle, Odoo), accounting software (QuickBooks, Xero, local Gulf systems), CRMs (Salesforce, HubSpot), and banking APIs including KNET and Benefit.</p>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section class="section cta-section" id="contact">
-  <div class="cta-inner">
-    <h2>Ready to Transform Your<br>Business with AI?</h2>
-    <p>Join Gulf businesses already using Agile AI Systems to automate workflows, engage customers, and make smarter decisions with data.</p>
-    <a href="#" class="btn-primary" style="font-size:1.1rem;padding:1.2rem 3rem">Book a Free Demo</a>
-    <div class="cta-badges">
-      <div class="cta-badge">No credit card required</div>
-      <div class="cta-badge">Live in 3-5 days</div>
-      <div class="cta-badge">Gulf-grade security</div>
-    </div>
-  </div>
+<div class="cta-inner">
+<h2>Ready to Transform Your<br/>Business with AI?</h2>
+<p>Join Gulf businesses already using Agile AI Systems to automate workflows, engage customers, and make smarter decisions with data.</p>
+<a class="btn-primary" href="#" style="font-size:1.1rem;padding:1.2rem 3rem">Book a Free Demo</a>
+<div class="cta-badges">
+<div class="cta-badge">No credit card required</div>
+<div class="cta-badge">Live in 3-5 days</div>
+<div class="cta-badge">Gulf-grade security</div>
+</div>
+</div>
 </section>
-
 <footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="logo">
-          <div class="logo-icon">AA</div>
+<div class="footer-inner">
+<div class="footer-grid">
+<div class="footer-brand">
+<div class="logo">
+<div class="logo-icon">AA</div>
           AgileAI Systems
         </div>
-        <p>Intelligent automation and AI solutions built from the ground up for Kuwait and Gulf businesses. Arabic-first, compliance-ready, and always secure.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <a href="#">AI Chatbots</a>
-        <a href="#">RPA Automation</a>
-        <a href="#">Unified Platform</a>
-        <a href="#">AI Accounting</a>
-        <a href="#">Document Intelligence</a>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <a href="#">About Us</a>
-        <a href="#">Careers</a>
-        <a href="#">Blog</a>
-        <a href="#">Contact</a>
-        <a href="#">Partners</a>
-      </div>
-      <div class="footer-col">
-        <h4>Legal</h4>
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms of Service</a>
-        <a href="#">Security</a>
-        <a href="#">Compliance</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2026 Agile AI Systems. All rights reserved.</span>
-      <span>Kuwait · Saudi Arabia · UAE · Qatar · Bahrain · Oman</span>
-    </div>
-  </div>
+<p>Intelligent automation and AI solutions built from the ground up for Kuwait and Gulf businesses. Arabic-first, compliance-ready, and always secure.</p>
+</div>
+<div class="footer-col">
+<h4>Services</h4>
+<a href="#">AI Chatbots</a>
+<a href="#">RPA Automation</a>
+<a href="#">Unified Platform</a>
+<a href="#">AI Accounting</a>
+<a href="#">Document Intelligence</a>
+</div>
+<div class="footer-col">
+<h4>Company</h4>
+<a href="#">About Us</a>
+<a href="#">Careers</a>
+<a href="#">Blog</a>
+<a href="#">Contact</a>
+<a href="#">Partners</a>
+</div>
+<div class="footer-col">
+<h4>Legal</h4>
+<a href="#">Privacy Policy</a>
+<a href="#">Terms of Service</a>
+<a href="#">Security</a>
+<a href="#">Compliance</a>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Agile AI Systems. All rights reserved.</span>
+<span>Kuwait · Saudi Arabia · UAE · Qatar · Bahrain · Oman</span>
+</div>
+</div>
 </footer>
-
 <script>
 // Navbar scroll effect
 const nav = document.getElementById('nav');
@@ -1081,10 +1117,7 @@ const observer = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
-
-  <!-- Smart Support AI Widget -->
-<script src="https://support-smartsolns.com/widget/chatbot-widget.js" data-customer="knergy" defer></script>
-  
+<!-- Smart Support AI Widget -->
+<script data-customer="knergy" defer="" src="https://support-smartsolns.com/widget/chatbot-widget.js"></script>
 </body>
 </html>
-
