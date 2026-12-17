@@ -454,6 +454,8 @@
             <button type="button" class="prompt-chip" data-prompt="Run WPS payroll check">WPS Payroll Check</button>
             <button type="button" class="prompt-chip ar" lang="ar" dir="rtl" data-prompt="ما اجمالى مصاريف الشركة الغير مباشرة ؟">ما اجمالى مصاريف الشركة الغير مباشرة ؟</button>
             <button type="button" class="prompt-chip ar" lang="ar" dir="rtl" data-prompt="ماذا لو زادت تكلفة الاصناف 10 % ؟">ماذا لو زادت تكلفة الاصناف 10 % ؟</button>
+            <button type="button" class="prompt-chip ar" lang="ar" dir="rtl" data-prompt="ما توقعات التدفق النقدي للأسابيع الأربعة القادمة؟">ما توقعات التدفق النقدي للأسابيع الأربعة القادمة؟</button>
+            <button type="button" class="prompt-chip ar" lang="ar" dir="rtl" data-prompt="ما أكبر 5 بنود مصروفات هذا الشهر، مقارنة بالشهور السابقة ؟">ما أكبر 5 بنود مصروفات هذا الشهر، مقارنة بالشهور السابقة ؟</button>
           </div>
           <form class="assistant-form" id="assistantForm">
             <input id="assistantInput" type="text" placeholder="Ask about invoices, VAT, WPS, or ERP status..." autocomplete="off" aria-label="Message Agile AI ERP Assistant" />
@@ -1138,6 +1140,8 @@
       const assistantForm = document.getElementById('assistantForm');
       const assistantInput = document.getElementById('assistantInput');
       const assistantReplies = [
+        { match: /توقعات.*التدفق النقدي|التدفق النقدي.*أسابيع/, html: '<span class="ar" lang="ar">توقع تجريبي لصافي التدفق النقدي بالدينار الكويتي: الأسبوع الأول +6,000، الثاني −2,500، الثالث +4,000، والرابع +3,500. صافي الأسابيع الأربعة <strong>+11,000 د.ك</strong>. مع رصيد افتتاحي قدره 20,000 د.ك، يصل الرصيد المتوقع في نهاية الأسبوع الرابع إلى <strong>31,000 د.ك</strong>.</span>', meta: 'Agile AI · Sample Forecast' },
+        { match: /أكبر.*بنود.*مصروفات|أعلى.*بنود.*مصاريف/, html: '<div class="ar" lang="ar"><strong>أكبر خمسة بنود في البيانات التجريبية</strong><br>المبلغ هذا الشهر بالدينار الكويتي، والتغير مقابل متوسط الأشهر الثلاثة السابقة:<ol style="padding-inline-start:1.25rem"><li>الرواتب: 18,000 (زيادة 5٪)</li><li>الإيجار: 6,000 (دون تغيير)</li><li>النقل: 4,200 (زيادة 20٪)</li><li>التسويق: 3,600 (انخفاض 10٪)</li><li>المرافق: 2,800 (زيادة 12٪)</li></ol></div>', meta: 'Agile AI · Sample Expense Comparison' },
         { match: /مصاريف.*غير مباشرة|مصروفات.*غير مباشرة/, html: '<span class="ar" lang="ar">في البيانات التجريبية، بلغ إجمالي المصاريف غير المباشرة لهذا الشهر <strong>12,500 د.ك</strong>، تشمل الإيجار والمرافق والمصاريف الإدارية.</span>', meta: 'Agile AI · Sample Data' },
         { match: /تكلفة.*الأ?صناف|تكلفة.*اصناف|تكلفة.*أصناف/, html: '<span class="ar" lang="ar">مثال تجريبي: إذا كانت تكلفة الأصناف المباعة <strong>20,000 د.ك</strong>، فزيادة 10٪ ترفعها إلى <strong>22,000 د.ك</strong> وتخفض إجمالي الربح بمقدار <strong>2,000 د.ك</strong> عند ثبات المبيعات.</span>', meta: 'Agile AI · Sample Scenario' },
         { match: /reminder|yes|send/i, html: 'Payment reminder &amp; online settlement link dispatched for <strong class="mono">#INV-089</strong>. Treasury log updated and audit trail archived.', meta: 'RPA Executed · 0.4s' },
